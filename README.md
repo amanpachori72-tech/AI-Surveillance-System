@@ -1,10 +1,10 @@
-<<<<<<< HEAD
+
 # AI Surveillance System
 
 A real-time surveillance application that uses [YOLOv8](https://github.com/ultralytics/ultralytics) to detect people, bags, and weapons through a webcam, alerts when something enters a user-defined restricted zone, and logs snapshots of confirmed threats.
 
 <p align="center">
-  <img src="docs/screenshots/sample_person_detected.jpg" width="70%" alt="Sample detection: person detected inside restricted zone">
+  <img src="c:\AI_survillience_model\snapshots\PERSON_DETECTED_20260422_141134.jpg" width="70%" alt="Sample detection: person detected inside restricted zone">
 </p>
 
 ## Features
