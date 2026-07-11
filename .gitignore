@@ -1,0 +1,21 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python Virtual Environment (Crucial so you don't upload thousands of dependency files)
+venv/
+.venv/
+
+# Local runtime outputs (Keep the empty folder structure, but ignore the snapshot images)
+snapshots/*
+!snapshots/.gitkeep
+
+# Large AI Model Weights (Keeps the folder clean, avoids GitHub file size limits)
+models/*.pt
+models/*.onnx
+
+# System files
+.DS_Store
+Thumbs.db
